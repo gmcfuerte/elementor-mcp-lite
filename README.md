@@ -8,6 +8,7 @@ implementation is absent from this repository.
 
 [![Listed on AllMCPs](https://allmcps.com/api/badge/elementor-mcp-lite)](https://allmcps.com/mcp/elementor-mcp-lite?verify=8e394cba-4695-474c-8797-17f853d501bc)
 [![Listed on mcp.tc](https://mcp.tc/i/elementor-mcp-lite/badge.svg)](https://mcp.tc/i/elementor-mcp-lite)
+[![gmcfuerte/elementor-mcp-lite MCP server](https://glama.ai/mcp/servers/gmcfuerte/elementor-mcp-lite/badges/score.svg)](https://glama.ai/mcp/servers/gmcfuerte/elementor-mcp-lite)
 
 
 ## Lite and Pro
