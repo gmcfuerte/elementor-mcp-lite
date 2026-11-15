@@ -42,6 +42,7 @@ if its client does not expose a resource browser.
 
 ## Guide and presentation
 
+- [Elementor MCP Lite 0.1.3: what it can read and what it cannot change](https://fuerteventuratv.net/en/joomla-app/2078-elementor-mcp-lite-013-read-only-tools): a concise walkthrough of the four read-only tools and their limits.
 - [Practical Lite guide (English)](https://fuerteventuratv.net/en/joomla-app/1887-gmc-mcp-lite-practical-guide): prerequisites, setup and a first read-only session.
 - [Presentation for clients (Italian PDF)](https://fuerteventuratv.net/images/manuali-cms/GMC-MCP-presentazione-clienti-IT-20261012.pdf): a short overview of the three Lite clients and the separate Pro editions.
 - [Pro features and annual plans](https://fuerteventuratv.net/en/cms/elementor-mcp).
