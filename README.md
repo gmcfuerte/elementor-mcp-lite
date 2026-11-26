@@ -80,9 +80,9 @@ as a substitute for Lite.
 
 1. Copy `sites.example.json` to a **local** `sites.json` and keep only the
    sites you own or are authorized to access. The file is ignored by Git.
-2. Set the credential environment variables named by `username_env`,
-   `password_env`, and the applicable Joomla token/key field. Never put
-   credential values in committed JSON or an MCP chat.
+2. Set the environment variables referenced by `username_env` and
+   `password_env` to the WordPress username and Application Password.
+   Keep credential values out of committed JSON and MCP chats.
 3. Set `ELEMENTOR_MCP_LITE_SITES` to the absolute path of that local JSON file.
 4. Add the server using `mcp.example.json`: replace the placeholders with
    the absolute Python executable and configuration file paths. Ensure
